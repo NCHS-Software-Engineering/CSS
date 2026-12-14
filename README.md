@@ -2,6 +2,8 @@
 
 The CSS is a dynamic web application designed to allow teachers to modify and preview schedules on a clock interface. It is currently designed to run on desktop computers through a web browser. The application has a client component that is meant to be displayed in a classroom, and an administrator component that controls the client's display.
 
+<img src="css/public/HAT.png" width="1000px" height="1000px" alt="alt" aria-alt="aria-alt" title="hello"/>
+
 # CSS (Next Rework)
 While CSS is currently in a functional state, I took it upon myself (being already familiar with the Next.js ecosystem) to upgrade the project to Next.js.\
 This fork is the full-fledged rewrite of the React scripts into Next.js.\
