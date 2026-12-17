@@ -1,0 +1,13 @@
+{
+    "example snippet": {
+        // for only TS, use "typescript"
+        // for only TSX use "typescriptreact"
+        // for both use "typescript,typescriptreact"
+        "scope": "typescript,typescriptreact",
+        "prefix": "THISISTHEGREATESTPLAN",
+        "body": [
+            "console.log(\"AHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH\");"
+        ],
+        "description": "this is an example snippet"
+    }
+}
