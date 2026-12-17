@@ -1,6 +1,7 @@
 --------------------------------------------------------------------------------** Methodology Construction:**--------------------------------------------------------------------------------
 
-**Team Name:** ZEB 
+**Team Name:** ZEB
+
 **Team Members:** Zach, Evan, Ben
 
 **Project:** Our app will display the time, weather, the current class, and school events. It is for students and teachers in the CTE classrooms. The main languages we use will be TypeScript and React. We will be building off a previous year's project.
